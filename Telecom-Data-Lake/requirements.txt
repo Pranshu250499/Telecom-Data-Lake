@@ -1,0 +1,22 @@
+# Telecom Data Lake Architecture
+
+# Big Data Processing
+pyspark==4.3.0
+
+# PostgreSQL Database
+psycopg2-binary==2.9.13
+sqlalchemy
+
+# Environment Configuration
+python-dotenv
+
+# Dashboard and Visualization
+streamlit
+plotly
+matplotlib
+
+# Excel Reporting
+openpyxl
+
+# Kafka Integration
+confluent-kafka

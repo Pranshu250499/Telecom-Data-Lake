@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+dist/
+build/
+.npm/
+
+# Python cache and test files
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# Generated data and reports
+data/spark_processed/
+reports/spark/
+*.log
+
+# Temporary files
+*.tmp
+*.bak
