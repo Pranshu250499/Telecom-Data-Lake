@@ -122,3 +122,64 @@ The database is designed to maintain:
 - Customer-level usage summaries.
 - Region-level usage summaries.
 - Analytical
+
+PROJECT STRUCTURE:
+
+Telecom-Data-Lake/
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── layouts/
+│   │   ├── three/
+│   │   ├── services/
+│   │   └── App.jsx
+│   └── package.json
+│
+├── backend/
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── services/
+│   └── server.js
+│
+├── src/
+│   ├── ingestion/
+│   ├── processing/
+│   ├── analytics/
+│   ├── database/
+│   └── spark/
+│
+├── kafka/
+│   ├── producers/
+│   └── consumers/
+│
+├── airflow/
+│   └── dags/
+│
+├── hadoop/
+├── hive/
+├── hbase/
+│
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   └── spark_processed/
+│
+├── reports/
+│
+├── sql/
+│   ├── schema.sql
+│   └── analytics.sql
+│
+├── tests/
+├── docker/
+├── .env.example
+├── .gitignore
+├── requirements.txt
+├── README.md
+├── LICENSE
+└── docker-compose.yml
